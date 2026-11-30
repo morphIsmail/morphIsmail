@@ -9,9 +9,9 @@
 
 ### Последние видео на канале ITDoctor
 <!-- YOUTUBE:START -->
+- [Онбординг ИИ-агента - Учим новые слова из мира ИИ #ai #shorts](https://www.youtube.com/shorts/JZXliw-yKsU)
+- [Почему блок больше заданного размера? Разбираем box-sizing в CSS | Урок 20 из 57](https://www.youtube.com/watch?v=qgoUXrK-olE)
 - [Омнимодальный ИИ - Учим новые слова из мира ИИ #ai #shorts](https://www.youtube.com/shorts/MIl1ojH5nXA)
-- [Размеры в CSS — когда использовать пиксели, проценты и ограничения min/max | Урок 19 из 57](https://www.youtube.com/watch?v=k3nM1z4cIxQ)
-- [CSS border и border-radius — от простой рамки до круга | Урок 18 из 57](https://www.youtube.com/watch?v=Q4pVniBOi1g)
 <!-- YOUTUBE:END -->
 
 <!--
