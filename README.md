@@ -9,9 +9,9 @@
 
 ### Последние видео на канале ITDoctor
 <!-- YOUTUBE:START -->
+- [Как использовать CSS-классы и избежать повторения одинаковых стилей | Урок 21 из 57](https://www.youtube.com/watch?v=-A1Taw8rnVc)
 - [Онбординг ИИ-агента - Учим новые слова из мира ИИ #ai #shorts](https://www.youtube.com/shorts/JZXliw-yKsU)
 - [Почему блок больше заданного размера? Разбираем box-sizing в CSS | Урок 20 из 57](https://www.youtube.com/watch?v=qgoUXrK-olE)
-- [Омнимодальный ИИ - Учим новые слова из мира ИИ #ai #shorts](https://www.youtube.com/shorts/MIl1ojH5nXA)
 <!-- YOUTUBE:END -->
 
 <!--
