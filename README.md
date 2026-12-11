@@ -1,4 +1,4 @@
-[![ITDoctor](https://github.com/morphIsmail/morphIsmail/blob/main/assets/header.jpg)](https://www.youtube.com/c/ITDoctor)
+<!-- [![ITDoctor](https://github.com/morphIsmail/morphIsmail/blob/main/assets/header.jpg)](https://www.youtube.com/c/ITDoctor) -->
 
 ## Автор канала ITDoctor
 Меня зовут **Исмаил Усеинов** я занимаюсь веб-разработкой с 2013 года.
@@ -42,10 +42,10 @@
 [![Курсы на Stepik](https://img.shields.io/badge/-Курсы_на_Stepik-08a652?style=for-the-badge)](https://stepik.org/users/387773773/teach)
 [![Boosty](https://img.shields.io/badge/-Boosty-FFA318?style=for-the-badge)](https://boosty.to/itdoctor)
 [![Telegram](https://img.shields.io/badge/-Telegram-333?style=for-the-badge&logo=telegram&logoColor=27A0D9)](https://t.me/itdoctor_official)
-<!-- [![Bot](https://img.shields.io/badge/-Bot-333?style=for-the-badge)](https://t.me/itdoctorNavigatorBot?start) -->
 [![VK](https://img.shields.io/badge/-VK-333?style=for-the-badge&logo=Vk&logoColor=27A0D9)](https://vk.com/itdoctorstudio)
 [![Дзен](https://img.shields.io/badge/-Дзен-333?style=for-the-badge)](https://zen.yandex.ru/itdoctor)
 [![Rutube](https://img.shields.io/badge/-Rutube-333?style=for-the-badge)](https://rutube.ru/channel/23500045/)
 [![GitHub](https://img.shields.io/badge/-GitHub-333?style=for-the-badge&logo=GitHub&logoColor=fff)](https://github.com/morphIsmail)
+<!-- [![Bot](https://img.shields.io/badge/-Bot-333?style=for-the-badge)](https://t.me/itdoctorNavigatorBot?start) -->
 <!-- [![Instagram](https://img.shields.io/badge/-Instagram-333?style=for-the-badge&logo=instagram&logoColor=B4068E)](https://instagram.com/ismail_asanovich) -->
 <!-- [![Курсы на Udemy](https://img.shields.io/badge/-Udemy-333?style=for-the-badge&logo=Udemy&logoColor=fff)](https://www.udemy.com/user/useinov-ismail-asanovich/) -->
